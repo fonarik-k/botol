@@ -1,0 +1,175 @@
+*{
+    margin: 0;
+    padding: 0;
+text-decoration: none;
+list-style: none;
+font-family: Familjen Grotesk;
+}
+  
+
+.sector{
+    width: 100%;
+    height: 860px;
+}
+.ul-main{
+   display: flex;
+   flex-direction: row;
+   margin-top: 21px;
+   margin-left: 91px;
+   justify-content: space-evenly;
+}
+.ul-mini{
+    display: flex;
+    flex-direction: row;
+    gap: 15px;
+}
+.ahref{
+    color: black;
+}
+
+.blue-a{
+    color: white;
+    background-image: linear-gradient(rgba(0, 209, 255, 1),rgba(26, 131, 255, 1));
+    padding: 12px 36px;
+    border-radius: 100px;
+    gap: 10px;
+    width: 101px;
+    position: center;
+    
+}
+.main-div{
+display: flex;
+flex-direction: column;
+align-items: center;
+letter-spacing: 2%;
+margin: 144px;
+gap: 20px;
+
+
+}
+.h1{
+    font-weight: 600;
+    font-size: 90px;
+}
+.pi{
+    font-weight: 400;
+    font-size: 30px;
+    letter-spacing: 2%;
+}
+.first-bottle{
+    width: 199px;
+    height: 199px;
+    border-radius: 414px;
+    position: relative;
+    left: 96px;
+    
+}
+.second-bottle{
+    width: 199px;
+    height: 199px;
+    border-radius: 414px;
+    position: relative;
+    left: 1519px;
+}
+/*недаработано */
+.forimg{
+    background-image: url(./BG\ circle.png);
+    background-repeat: no-repeat;
+    position: relative;
+   
+}
+.black-sector{
+    width: 100%;
+    height: 860px;
+    background-color: rgba(32, 41, 44, 1);
+    margin-top: 100px;
+}
+.ul-mai{
+display: flex;
+flex-direction: column;
+position:relative;
+left: 1390px;
+bottom: 578px;
+gap: 50px;
+color: rgba(255, 255, 255, 1);
+
+
+}
+.ul-mai li img{
+    width: 70px;
+    height: 70px;
+    
+}
+.line-bottle{
+width: 159,5px;
+height: 680px;
+position: relative;
+bottom: 1129px;
+left: 676px;
+}
+.group{
+    display: flex;
+    flex-direction: row;
+    flex-wrap: wrap;
+    gap: 70px;
+    justify-content: center;
+    font-weight: 400;
+}
+.third-section{
+    width: 100%;
+    height: 860px;
+    margin: 100px;
+}
+.btn{
+    border: none;
+    color: white;
+    background-image: linear-gradient(rgba(0, 209, 255, 1),rgba(26, 131, 255, 1));
+    padding: 12px 36px;
+    border-radius: 100px;
+    width: 190px;
+}
+.cartochka{
+    width: 420px;
+    height: 539px;
+    
+}
+.cartochka img{
+border-radius: 24px;
+    }
+    .four-section{
+        width: 100%;
+        height: 860px;
+        margin-top: 400px;
+        background-image: url(./bg\ 4section.png);
+    }
+    .obshiy{
+display: flex;
+flex-direction: row;
+justify-content: center;
+color: white;
+  }
+  .text-info{
+    margin-top: 80px;
+    margin-left: 95px;
+    padding: 40px;
+  }
+  .iconcka{
+    display: flex;
+    flex-direction: row;
+    width: 463px;
+    height: 68px;
+    margin-top: 90px;
+    border-radius: 28px;
+    border: 1px solid white;
+    padding: 24px;
+    gap: 10px;
+    background-image: linear-gradient(rgba(0, 0, 0, 0.2));
+  }
+  .number{
+    font-size: 34px;
+    height: 75px;
+  }
+  .iconcka p{
+    font-size: 32px;
+    color: rgba(255, 255, 255, 1);
+  }
